@@ -7,49 +7,8 @@ X-WR-CALNAME:Wiener Staatsoper - Ticket Sales
 X-WR-TIMEZONE:Europe/Vienna
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 BEGIN:VEVENT
-UID:e8d868ec87c4bfe22d52bd1f@vienna-opera-sales
-DTSTAMP:20261201T085424Z
-DTSTART;TZID=Europe/Vienna:20261201T100000
-DTEND;TZID=Europe/Vienna:20261201T103000
-SUMMARY:Wiener Staatsoper – Ticket sales: Der Rosen­kavalier\, Die Za
- uber­flöte für Kinder\, Norma (+3 more)
-LOCATION:Wiener Staatsoper\, Wien
-DESCRIPTION:Opera performances going on sale:\n05.02.2027: Die Zauber­
- flöte für Kinder\n08.02.2027: Der Rosen­kavalier\n10.02.2027: Turand
- ot\n12.02.2027: Der Rosen­kavalier\n14.02.2027: Turandot\n15.02.2027:
-  Der Rosen­kavalier\n17.02.2027: Turandot\n19.02.2027: Der Rosen­kava
- lier\n20.02.2027: Turandot\n21.02.2027: Premiere\n22.02.2027: Norma\n
- 23.02.2027: Turandot\n24.02.2027: Un ballo in maschera\n26.02.2027: N
- orma\n27.02.2027: Un ballo in maschera\n28.02.2027: Norma\nSale openi
- ng: 01.12.2026 10:00 Vienna time\nCalculated using the standard month
- ly sale policy for 16 performances\; check for exceptions.\nReminders
-  are alarms inside this event\, not separate calendar events.\nSource
- : https://www.wiener-staatsoper.at/kalender/oper/
-URL:https://www.wiener-staatsoper.at/kalender/oper/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Vienna opera ticket sales – 3 months before
-TRIGGER;VALUE=DATE-TIME:20260901T080000Z
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Vienna opera ticket sales – 1 month before
-TRIGGER;VALUE=DATE-TIME:20261101T090000Z
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Vienna opera ticket sales – 1 week before
-TRIGGER;VALUE=DATE-TIME:20261124T090000Z
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Vienna opera ticket sales – 1 day before
-TRIGGER;VALUE=DATE-TIME:20261130T090000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:92a6fbd0ddfde23b8816145e@vienna-opera-sales
-DTSTAMP:20261201T085424Z
+DTSTAMP:20261202T085555Z
 DTSTART;TZID=Europe/Vienna:20270101T100000
 DTEND;TZID=Europe/Vienna:20270101T103000
 SUMMARY:Wiener Staatsoper – Ticket sales: La Traviata\, Norma\, Parsif
@@ -91,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b163c9dbba25fb37db3ae101@vienna-opera-sales
-DTSTAMP:20261201T085424Z
+DTSTAMP:20261202T085555Z
 DTSTART;TZID=Europe/Vienna:20270201T100000
 DTEND;TZID=Europe/Vienna:20270201T103000
 SUMMARY:Wiener Staatsoper – Ticket sales: Ariadne auf Naxos\, Carmen\,
@@ -136,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d397709a9533eb0fa53ff04d@vienna-opera-sales
-DTSTAMP:20261201T085424Z
+DTSTAMP:20261202T085555Z
 DTSTART;TZID=Europe/Vienna:20270301T100000
 DTEND;TZID=Europe/Vienna:20270301T103000
 SUMMARY:Wiener Staatsoper – Ticket sales: Arabella\, Carmen\, Der flie
@@ -181,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3ec450ecb120a16f3c2cefc1@vienna-opera-sales
-DTSTAMP:20261201T085424Z
+DTSTAMP:20261202T085555Z
 DTSTART;TZID=Europe/Vienna:20270401T100000
 DTEND;TZID=Europe/Vienna:20270401T103000
 SUMMARY:Wiener Staatsoper – Ticket sales: Andrea Chénier\, Arabella\,
