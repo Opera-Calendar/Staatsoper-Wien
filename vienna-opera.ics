@@ -7,21 +7,8 @@ X-WR-CALNAME:Wiener Staatsoper - All Operas
 X-WR-TIMEZONE:Europe/Vienna
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 BEGIN:VEVENT
-UID:482ed8a412c9edd63b097414@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
-SUMMARY:La Bohème
-LOCATION:Wiener Staatsoper\, Wien
-DTSTART;TZID=Europe/Vienna:20261213T180000
-DTEND;TZID=Europe/Vienna:20261213T204500
-DESCRIPTION:Composer: Giacomo Puccini\nConductor: Domingo Hindoyan\nEn
- d time: official\nSeated-ticket public sale: 01.10.2026 10:00 Vienna 
- time (calculated from official monthly sale policy\; verify exception
- s)\nSource: https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
-URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
-END:VEVENT
-BEGIN:VEVENT
 UID:94885c526b54589898545336@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Zauber­flöte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261215T183000
@@ -34,11 +21,11 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5efdb1466cfe153aaf5876@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Premiere
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261217T190000
-DTEND;TZID=Europe/Vienna:20261217T220000
+DTEND;TZID=Europe/Vienna:20261217T214500
 DESCRIPTION:Composer: La Damnation de Faust\nConductor: Bertrand de Bi
  lly\nEnd time: official\nSeated-ticket public sale: 01.10.2026 10:00 
  Vienna time (calculated from official monthly sale policy\; verify ex
@@ -48,7 +35,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb5288de1fe07d825b92647@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Zauber­flöte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261218T190000
@@ -61,7 +48,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:bf9a6d5a518cb1ec3c141eac@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Les Pêcheurs de perles
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261219T193000
@@ -74,11 +61,11 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:775de9e94ba915a049b51400@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Damnation de Faust
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261220T190000
-DTEND;TZID=Europe/Vienna:20261220T220000
+DTEND;TZID=Europe/Vienna:20261220T214500
 DESCRIPTION:Composer: Hector Berlioz\nConductor: Bertrand de Billy\nEn
  d time: official\nSeated-ticket public sale: 01.10.2026 10:00 Vienna 
  time (calculated from official monthly sale policy\; verify exception
@@ -87,7 +74,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:e77cea0dbf9d20a1b40cb00f@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Les Pêcheurs de perles
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261222T190000
@@ -100,11 +87,11 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff82b6a6e4feb42a20880ad2@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Damnation de Faust
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261223T190000
-DTEND;TZID=Europe/Vienna:20261223T220000
+DTEND;TZID=Europe/Vienna:20261223T214500
 DESCRIPTION:Composer: Hector Berlioz\nConductor: Bertrand de Billy\nEn
  d time: official\nSeated-ticket public sale: 01.10.2026 10:00 Vienna 
  time (calculated from official monthly sale policy\; verify exception
@@ -113,7 +100,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:1272a085e9a14746e3a1b4d4@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Les Pêcheurs de perles
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261225T160000
@@ -126,11 +113,11 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:60a22c63b8b474ab7c5624a4@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Damnation de Faust
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261227T190000
-DTEND;TZID=Europe/Vienna:20261227T220000
+DTEND;TZID=Europe/Vienna:20261227T214500
 DESCRIPTION:Composer: Hector Berlioz\nConductor: Bertrand de Billy\nEn
  d time: official\nSeated-ticket public sale: 01.10.2026 10:00 Vienna 
  time (calculated from official monthly sale policy\; verify exception
@@ -139,11 +126,11 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:8456a2d101778daab5316583@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Damnation de Faust
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20261229T190000
-DTEND;TZID=Europe/Vienna:20261229T220000
+DTEND;TZID=Europe/Vienna:20261229T214500
 DESCRIPTION:Composer: Hector Berlioz\nConductor: Bertrand de Billy\nEn
  d time: official\nSeated-ticket public sale: 01.10.2026 10:00 Vienna 
  time (calculated from official monthly sale policy\; verify exception
@@ -152,7 +139,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2026/dezember/
 END:VEVENT
 BEGIN:VEVENT
 UID:c60f260e5ddacf383fac172e@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Zauber­flöte für Kinder
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270205T170000
@@ -166,7 +153,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a88ddb87cb0f3f23d17808c@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der Rosen­kavalier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270208T173000
@@ -179,7 +166,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:690f8f922353b99098981af9@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Turandot
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270210T190000
@@ -192,7 +179,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:bc42a1d0ae555dacf0f9e179@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der Rosen­kavalier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270212T180000
@@ -205,7 +192,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:82bcf11157f2476af60d7d3e@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Turandot
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270214T190000
@@ -218,7 +205,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7b6627919c86e38b2c91c0@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der Rosen­kavalier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270215T173000
@@ -231,7 +218,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:b923d67b2bcf745c72ce56c9@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Turandot
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270217T190000
@@ -244,7 +231,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:6f3c7c1fe15a275e40ce3afe@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der Rosen­kavalier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270219T180000
@@ -257,7 +244,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:50524bc106927b97e355414a@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Turandot
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270220T193000
@@ -270,7 +257,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:097720e95f6c05bd7b31222d@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Premiere
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270221T190000
@@ -284,7 +271,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:db0d6ed0ac6f4d798cf157ae@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Norma
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270222T190000
@@ -298,7 +285,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:d61f60b7714ccbf7dfc2b5c4@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Turandot
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270223T190000
@@ -311,7 +298,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e54013d4d16b3d29d101708b@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270224T190000
@@ -324,7 +311,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:6a1e6ceeefd7c98f5c5534bd@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Norma
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270226T190000
@@ -338,7 +325,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ae1f460cb1d2109b6d28633@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270227T190000
@@ -351,7 +338,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:c3791e460544dc562d09d114@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Norma
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270228T190000
@@ -365,7 +352,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/februar/
 END:VEVENT
 BEGIN:VEVENT
 UID:49dfa4b93a409c8f9c49e282@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Norma
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270303T183000
@@ -378,7 +365,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:d0d58171c7b3910e55c90621@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Tosca
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270304T190000
@@ -392,7 +379,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:871a5a589d9083c5b7c9e654@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270305T190000
@@ -405,7 +392,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:a117935839559c4a9c4d2fd0@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Tosca
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270306T190000
@@ -419,7 +406,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:945a2f90c1169110e8b36664@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270307T190000
@@ -432,7 +419,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:2d07ec6f0891f7172702bf08@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Tosca
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270309T190000
@@ -446,7 +433,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:e50d51468fb65409f9dd9943@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270310T190000
@@ -459,7 +446,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:53ea2642c81b648138cf9be5@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Traviata
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270311T183000
@@ -473,7 +460,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:7e47112adf4f886972a4d98f@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Traviata
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270314T190000
@@ -487,7 +474,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:e0b8c4055964320f7df7f1ef@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Premiere
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270315T183000
@@ -500,7 +487,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:81879d5f56afb35b66fc8fd5@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Traviata
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270317T190000
@@ -514,7 +501,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:38303c48d559f0b9733fb6be@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Pique Dame
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270318T190000
@@ -528,7 +515,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:c40a91ce49e4b76916c11684@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Salome
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270319T190000
@@ -541,7 +528,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:2d861078ce5881e3076ba20a@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:La Traviata
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270320T190000
@@ -555,7 +542,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:f82dcf1a5dff7fa1c69f05a7@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Pique Dame
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270321T180000
@@ -569,7 +556,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:742c38da367f81b13ee3f987@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Salome
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270323T200000
@@ -582,7 +569,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:2c88cd744654a6e2f7e56ff1@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Pique Dame
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270324T190000
@@ -596,7 +583,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:a54b45dca78cd76622d41ef9@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Parsifal
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270325T173000
@@ -609,7 +596,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:b7f0ce8e43c481e6dd4d299c@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Pique Dame
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270327T190000
@@ -623,7 +610,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:4788617d953fbd8c903e2108@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Salome
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270328T190000
@@ -636,7 +623,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:b203d7a549ea357df3dfaddd@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Parsifal
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270329T170000
@@ -649,7 +636,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:c7322d1c40f44c043c97c975@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Salome
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;TZID=Europe/Vienna:20270331T200000
@@ -662,7 +649,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/maerz/
 END:VEVENT
 BEGIN:VEVENT
 UID:a34cf2da20b51a61c61fb13d@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Parsifal
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270401
@@ -676,7 +663,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:c5fa3acd1ee080bc5c8af3f5@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Il Barbiere di Siviglia
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270402
@@ -690,7 +677,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:9231753897fd3faf525e6cd1@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Parsifal
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270403
@@ -704,7 +691,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:005763ffd17a876c64c92a32@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Tristan und Isolde
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270404
@@ -718,7 +705,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:8dfa2dd54f10c2210deca835@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Il Barbiere di Siviglia
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270406
@@ -732,7 +719,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:53420d4b1ff0c32609c9179d@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Manon Lescaut
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270407
@@ -746,7 +733,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:388e30a86bf229f6434057a9@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Tristan und Isolde
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270408
@@ -760,7 +747,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d2345ae13d889bd55cf8d44@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Il Barbiere di Siviglia
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270409
@@ -774,7 +761,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d737624e6fdefa4c3c98cbe@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Manon Lescaut
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270410
@@ -788,7 +775,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:51c3e52ab66f29aca020846d@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Tristan und Isolde
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270411
@@ -802,7 +789,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:c1e6452dea61564d12868261@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Manon Lescaut
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270414
@@ -816,7 +803,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:b931ba1e44c9d5de12968d72@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Tristan und Isolde
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270415
@@ -830,7 +817,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:d11aa36eca10361a3b44ead2@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Così fan tutte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270416
@@ -844,7 +831,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:fc608aa575fe58b079ece994@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Ariadne auf Naxos
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270417
@@ -858,7 +845,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:972796785c070f7a0c5fbf05@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Manon Lescaut
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270418
@@ -872,7 +859,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:ea8d11b3bbc188c07a76cc30@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Così fan tutte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270419
@@ -886,7 +873,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:bf0f4f864451ede99d4f6346@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Ariadne auf Naxos
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270421
@@ -900,7 +887,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:04a51c3fe523f1b72570b088@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Così fan tutte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270423
@@ -914,7 +901,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:e39095bb74287f3c5a41ca45@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Ariadne auf Naxos
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270424
@@ -928,7 +915,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:4acad0f8e8077d61b1e10e80@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die tote Stadt
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270425
@@ -942,7 +929,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:44c677718faa3849798a5d46@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Così fan tutte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270426
@@ -956,7 +943,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c9afbfdb16dfb1c1a61a7b2@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die tote Stadt
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270428
@@ -970,7 +957,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:b354b781dce273246865cccb@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Così fan tutte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270429
@@ -984,7 +971,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:da634516efafa5b0f49f236c@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Carmen
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270430
@@ -998,7 +985,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/april/
 END:VEVENT
 BEGIN:VEVENT
 UID:2ecdf75a62c229bb23da1141@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die tote Stadt
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270501
@@ -1012,7 +999,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:53c5714c4ea717162b7fe5f8@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Carmen
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270504
@@ -1026,7 +1013,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:a1697137189dc10df715c3b1@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die tote Stadt
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270505
@@ -1040,7 +1027,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d767ea46c706641b1a0433b@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Meistersinger von Nürnberg
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270506
@@ -1054,7 +1041,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:b2e834c29ef8be96c37656c2@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Carmen
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270507
@@ -1068,7 +1055,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:ca40ea8d1f7d15c209c51b11@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Zauber­flöte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270508
@@ -1082,7 +1069,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:0522aa0e2443877209ab8456@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Meistersinger von Nürnberg
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270509
@@ -1096,7 +1083,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef2738d53927b1a4a0af3733@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Zauber­flöte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270511
@@ -1110,7 +1097,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:f7510639872c0a5ac91be118@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Meistersinger von Nürnberg
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270512
@@ -1124,7 +1111,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:55813fb948d81e57b9416e97@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:L'Elisir d'amore
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270513
@@ -1138,7 +1125,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:17631efd278df846638e8080@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Zauber­flöte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270514
@@ -1152,7 +1139,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:69b27472fa438f2e15fc1bdd@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:L'Elisir d'amore
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270515
@@ -1166,7 +1153,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:16b0d40734777dbe37022767@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Meistersinger von Nürnberg
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270516
@@ -1180,7 +1167,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:271830d9b8013db0271a6fba@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Lulu
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270517
@@ -1194,7 +1181,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:4b8021be4046d33c768b272f@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:L'Elisir d'amore
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270518
@@ -1208,7 +1195,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:cb02e04294baddab4f390ee4@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Die Zauber­flöte
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270519
@@ -1222,7 +1209,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:c695f7b11874de850d19aaef@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Lulu
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270520
@@ -1236,7 +1223,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:b7ea15b3f040086cf56db481@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Arabella
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270522
@@ -1250,7 +1237,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:1a809501466003c1b84da7dc@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Lulu
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270523
@@ -1264,7 +1251,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:060b123f0b49b1fe19b2edbc@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Lulu
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270526
@@ -1278,7 +1265,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:99ee158e1afac68960c0cfa0@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Arabella
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270527
@@ -1292,7 +1279,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:0fa22bf5ad670b2d6b1a6556@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Arabella
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270529
@@ -1306,7 +1293,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:e666d0c14211694eb337bdae@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der fliegende Holländer
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270530
@@ -1320,7 +1307,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/mai/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc664191e43fc0953422e6ff@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Arabella
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270601
@@ -1334,7 +1321,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:b34d20d533c6e5f4d515795c@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der fliegende Holländer
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270603
@@ -1348,7 +1335,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:cfb3a300ba2b16a03e910512@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Le nozze di Figaro
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270605
@@ -1362,7 +1349,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:89119d948cb09111a02917ff@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der fliegende Holländer
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270606
@@ -1376,7 +1363,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:30ef7bc502064dd37a114aae@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Le nozze di Figaro
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270608
@@ -1390,7 +1377,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:251ce5f74ac4c7caa042c817@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Der fliegende Holländer
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270610
@@ -1404,7 +1391,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:8c9928d565880cea497aa384@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Premiere
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270611
@@ -1418,7 +1405,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:dc670c53428119089ca51f9e@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Le nozze di Figaro
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270612
@@ -1432,7 +1419,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4485c5fd3765be20869261c@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Le nozze di Figaro
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270614
@@ -1446,7 +1433,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:ae868cca628ab9e220b1cee5@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:I Ca­pu­le­ti e i Mon­tecchi
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270615
@@ -1460,7 +1447,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:5b966bbf31ebf5b802a04ab3@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270617
@@ -1474,7 +1461,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:5c97f1d9ac69fe947018bea8@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Andrea Chénier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270618
@@ -1488,7 +1475,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:6cdc8f282cdd4a5bef05b1e3@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:I Ca­pu­le­ti e i Mon­tecchi
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270619
@@ -1502,7 +1489,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:f22860cd798a41211978f96b@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270620
@@ -1516,7 +1503,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:62417ceee7a6fb17e7d8d784@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Andrea Chénier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270621
@@ -1530,7 +1517,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:f079137804761a1f316b703e@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:I Ca­pu­le­ti e i Mon­tecchi
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270622
@@ -1544,7 +1531,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:fc62bda12c9af440b38ea45b@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270623
@@ -1558,7 +1545,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:52f2fa6b0ea94aab1d36f3c9@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Andrea Chénier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270624
@@ -1572,7 +1559,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:b6255ee98a187b2eeaac1ad9@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:I Ca­pu­le­ti e i Mon­tecchi
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270625
@@ -1586,7 +1573,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:5138191c3ee23c084d1e046c@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Un ballo in maschera
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270626
@@ -1600,7 +1587,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:f344e16a9ca26a753189e56e@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Andrea Chénier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270627
@@ -1614,7 +1601,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:6f565dc1d9b2026c5ff3d562@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:I Ca­pu­le­ti e i Mon­tecchi
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270629
@@ -1628,7 +1615,7 @@ URL:https://www.wiener-staatsoper.at/kalender/oper/2027/juni/
 END:VEVENT
 BEGIN:VEVENT
 UID:27f522afcea1492caac90ef2@vienna-opera-calendar
-DTSTAMP:20261213T215649Z
+DTSTAMP:20261215T021149Z
 SUMMARY:Andrea Chénier
 LOCATION:Wiener Staatsoper\, Wien
 DTSTART;VALUE=DATE:20270630
